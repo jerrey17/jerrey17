@@ -132,7 +132,7 @@ cp console/.local-state/console.config.example.yaml console/.local-state/console
 
 ## 公开仓库的边界
 
-`workspace/` 里的需求正文、缺陷记录和复验表默认不提交，只保留空目录。密码、token、连接串和 webhook 真值不入库；样例用占位符，真值放在已被 `.gitignore` 覆盖的本机文件里。
+公开仓库带着空的 `workspace/`。用这个框架时新建的需求文件可以提交。公司需求正文、缺陷记录、复验表、内网地址和名单仍然不能进这个仓库。密码、token、连接串和 webhook 真值不入库；样例用占位符，真值放在已被 `.gitignore` 覆盖的本机文件里。
 
 别人拿走这个框架之后，用自己的需求目录在本地跑。三条链里的业务名词可以按自己的发布方式改，协议不变的部分是：角色分开、下一手字段化、验证者不写下结论、关键门等人。
 
