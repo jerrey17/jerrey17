@@ -20,6 +20,10 @@
 
 不需要生产环境权限，不经手资金。
 
+## 支付文章
+
+写对账、重复扣款、退款等具体问题，每篇附自查清单。见[文章目录](https://github.com/jerrey17/jerrey17/tree/main/payment-articles)。
+
 ## 开源项目
 
 | 项目 | 说明 |
