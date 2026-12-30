@@ -16,10 +16,6 @@ __pycache__/
 *.pyc
 console/.local-state/dev-swarm.pid
 
-# 需求协作数据留在本机，不进公开仓库
-workspace/*
-!workspace/.gitkeep
-
 # GitNexus 自动生成（不入库，索引本仓时重新产生）
 AGENTS.md
 CLAUDE.md

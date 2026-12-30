@@ -10,7 +10,7 @@ description: dev-swarm 多 agent 研发流程编排（dev-workflow 替代者）�
 ## 不可变参数
 
 ```text
-MONOREPO=                        # 本机克隆路径，启动前填上，不入库
+MONOREPO=                        # 开工时用 git rev-parse --show-toplevel 填成当前克隆根目录
 CONFIG=$MONOREPO/dev-swarm.yaml
 CONTRACT=$MONOREPO/skill/protocol/agent-contract.md
 PROFILES=$MONOREPO/skill/pipeline/                          # java-business.yaml / toolchain.yaml
